@@ -1,167 +1,217 @@
-# 👋 Hi, I'm Varnika Moorthy
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=3000&pause=1000&color=0FF0FC&center=true&vCenter=true&width=850&lines=VARNIKA+MOORTHY;Software+Developer;Python+%7C+Next.js+%7C+Applied+AI;Exploring+Agentic+AI+%26+RAG;Building+Practical+Software+Solutions" />
-</p>
+<!-- ========================================= -->
+<!-- VARNIKA MOORTHY | GITHUB PROFILE README  -->
+<!-- ========================================= -->
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="75%" />
-</p>
+<div align="center">
 
----
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=34&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=850&height=65&lines=VARNIKA+MOORTHY;SOFTWARE+DEVELOPER;PYTHON+%2F+NEXT.JS+%2F+APPLIED+AI;BUILDING+WHAT'S+NEXT." alt="Typing SVG" />
 
-## 🚀 About Me
+### Software Developer · Applied AI · Full-Stack Engineering
 
-I'm a **Software Developer** with 2+ years of combined professional experience in enterprise application development, full-stack development, and AI-powered platforms.
+*Turning ideas into intelligent, practical software solutions.*
 
-💻 Currently working as an **Associate Engineer at Cloud Destinations**, contributing to an enterprise AI agent management platform.
+<br/>
 
-🤖 Exploring **Agentic AI, Multi-Agent Systems, RAG pipelines, and AI workflow orchestration**.
+<a href="https://www.linkedin.com/in/varnika-moorthy-84411324a">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-67E8F9?style=flat-square&logo=linkedin&logoColor=black" />
+</a>
+&nbsp;
+<a href="mailto:varnikamoorthy7788@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-67E8F9?style=flat-square&logo=gmail&logoColor=black" />
+</a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=VarnikaMoorthy&label=PROFILE+VIEWS&color=67E8F9&style=flat-square" />
 
-⚙️ Experienced in Python backend development, Next.js, React, REST APIs, C#, .NET Framework MVC, and SQL Server.
+<br/><br/>
 
-🎓 Pursuing **Master of Computer Applications (MCA)** at Bharathiar University.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:172554,100:164e63&height=2&section=header" width="100%" />
 
-🌱 Passionate about building scalable applications, solving technical challenges, and continuously learning emerging technologies.
+</div>
 
----
+## 01 / THE PERSON BEHIND THE CODE
 
-## 💼 Professional Experience
+I'm **Varnika Moorthy**, a Software Developer with 2+ years of combined professional experience in enterprise application development, full-stack engineering, and AI-powered platforms.
 
-### Cloud Destinations Infotech Pvt. Ltd.
-**Associate Engineer | January 2026 – Present**
+Currently, I'm working at **Cloud Destinations** as an Associate Engineer, contributing to an enterprise AI agent management platform.
 
-- Contributing to enterprise AI agent management platform development.
-- Working with Python backend and Next.js frontend.
-- Supporting multi-agent systems and AI workflow orchestration.
-- Configuring and maintaining RAG pipelines.
-- Working with Agno and LangGraph-based capabilities.
-- Developing and integrating REST APIs.
-- Supporting application monitoring, debugging, and environment promotion.
+My journey started with .NET application development and has grown into Python backend engineering, modern frontend development, and Applied AI.
 
-### Shloklabs (Now Mayvel)
-**Software Developer Trainee | December 2023 – September 2024**
+```python
+varnika = {
+    "role": "Software Developer",
+    "currently_working_at": "Cloud Destinations",
+    "currently_exploring": [
+        "Agentic AI",
+        "Multi-Agent Systems",
+        "RAG Pipelines",
+        "AI Workflow Orchestration"
+    ],
+    "technologies": [
+        "Python",
+        "Next.js",
+        "React",
+        "C#",
+        "SQL"
+    ],
+    "education": "MCA @ Bharathiar University",
+    "mindset": "Learn. Build. Improve. Repeat."
+}
+```
 
-- Contributed to Pro Inspector, a cloud-based inspection and auditing platform.
-- Worked with C#, .NET Framework MVC, and VB.NET.
-- Developed and optimized SQL queries and stored procedures.
-- Worked on REST API development and integration.
-- Performed web, Android, and iOS application testing.
-- Supported debugging, troubleshooting, and technical documentation.
+## 02 / WHAT I WORK WITH
 
----
-
-## 🛠️ Tech Stack & Technologies
-
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,cs" />
-</p>
-
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react" />
-</p>
-
-### Backend & Frameworks
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet,flask" />
-</p>
-
-### Databases & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
-</p>
-
-### Applied AI & Agentic AI
+### Development
 
 <p>
-  <img src="https://img.shields.io/badge/Agentic_AI-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Multi--Agent_Systems-0A9396?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-264653?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Agno-FFB703?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangGraph-1D3557?style=for-the-badge" />
+<img src="https://skillicons.dev/icons?i=python,js,react,nextjs,cs,dotnet,flask&theme=dark" />
 </p>
 
-### Other Technical Skills
+### Data & Engineering Tools
 
-- REST API Development & Integration
-- SQL Server & Database Management
-- Application Debugging & Troubleshooting
-- Functional & Integration Testing
-- AI Agent Workflow Configuration
-
----
-
-## 🚀 Featured Projects
-
-### 1. 🌱 Drone-Based Crop, Fruit & Flower Detection
-
-**Technologies:** Python | YOLOv8 | OpenCV | Deep Learning
-
-- Developed an object detection system to identify and classify crops, fruits, and flowers from drone images.
-- Implemented YOLOv8 for object detection and model training.
-- Used OpenCV for image processing and bounding-box visualization.
-- Evaluated model performance using precision, recall, and F1-score.
-
-### 2. ₿ Bitcoin Price Prediction Using Machine Learning
-
-**Technologies:** Python | Flask | Scikit-learn | TensorFlow
-
-- Developed a machine learning application to predict Bitcoin prices using regression techniques.
-- Built a Flask-based web application to display prediction results.
-- Used Scikit-learn for data preprocessing and model training.
-- Explored TensorFlow for machine learning model development.
-- Visualized historical data trends using Matplotlib and Seaborn.
-
-🔗 **Repository:** [Bitcoin Price Prediction Using ML](https://github.com/VarnikaMoorthy/Bitcoin-Price-Prediction-Using-ML)
-
----
-
-## 🎓 Education
-
-**Master of Computer Applications (MCA)**  
-Bharathiar University | 2026 – 2028
-
-**Bachelor of Science – Information Technology**  
-PSG College of Arts & Science | 2021 – 2024  
-CGPA: 8.1
-
----
-
-## 🏆 Achievements
-
-- Rajyapuraskar Award – Recognized by the Governor of Tamil Nadu.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=VarnikaMoorthy&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=VarnikaMoorthy&theme=tokyonight&hide_border=true" />
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark" />
 </p>
 
-<p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VarnikaMoorthy&layout=compact&theme=tokyonight&hide_border=true" />
+### Applied AI & Agentic Systems
+
+<p>
+<img src="https://img.shields.io/badge/AGENTIC_AI-Exploring-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/MULTI--AGENT_SYSTEMS-Exploring-0891B2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-Working_with-0D9488?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AGNO-Framework-6366F1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LANGGRAPH-Orchestration-334155?style=for-the-badge" />
 </p>
 
----
+## 03 / PROFESSIONAL JOURNEY
 
-## 🌐 Let's Connect
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/varnika-moorthy-84411324a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:varnikamoorthy7788@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/VarnikaMoorthy">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+### CLOUD DESTINATIONS
 
-<p align="center">
-  <i>Always learning, building, and exploring what's next. 🚀</i>
-</p>
+**Associate Engineer**
+
+`January 2026 – Present`
+
+- Enterprise AI platform development.
+- Python backend engineering.
+- Next.js frontend development.
+- Agentic AI and multi-agent workflows.
+- RAG pipeline configuration.
+- REST API integration.
+- Application debugging and monitoring.
+
+</td>
+<td width="50%" valign="top">
+
+### SHLOKLABS
+
+**Software Developer Trainee**
+
+`December 2023 – September 2024`
+
+- Pro Inspector platform development.
+- C# and .NET Framework MVC.
+- VB.NET service-layer components.
+- SQL Server and stored procedures.
+- REST API development.
+- Application testing and debugging.
+- Technical documentation.
+
+</td>
+</tr>
+</table>
+
+## 04 / SELECTED PROJECTS
+
+### 01. Drone-Based Crop, Fruit & Flower Detection
+
+**Computer Vision · Deep Learning**
+
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/YOLOv8-111827?style=flat-square" />
+<img src="https://img.shields.io/badge/OPENCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+
+An object detection solution designed to identify and classify crops, fruits, and flowers from drone imagery.
+
+- YOLOv8-based object detection and model training.
+- Image processing using OpenCV.
+- Bounding-box visualization and confidence scores.
+- Model evaluation using precision, recall, and F1-score.
+
+### 02. Bitcoin Price Prediction
+
+**Machine Learning · Predictive Analytics**
+
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FLASK-111827?style=flat-square&logo=flask" />
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/TENSORFLOW-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+
+A machine learning application exploring Bitcoin price prediction through historical data and regression techniques.
+
+- Data preprocessing and model training.
+- Flask-based prediction interface.
+- Machine learning experimentation.
+- Data visualization using Matplotlib and Seaborn.
+
+<div align="center">
+
+<a href="https://github.com/VarnikaMoorthy/Bitcoin-Price-Prediction-Using-ML">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-View_Repository-67E8F9?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</div>
+
+## 05 / EDUCATION & ACHIEVEMENTS
+
+| Qualification | Institution | Year |
+|:---|:---|:---|
+| MCA | Bharathiar University | 2026–2028 |
+| B.Sc. Information Technology | PSG College of Arts & Science | 2021–2024 |
+
+**Achievement**
+
+🏅 Rajyapuraskar Award — Governor of Tamil Nadu.
+
+## 06 / GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VarnikaMoorthy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=67E8F9" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=VarnikaMoorthy&theme=tokyonight&hide_border=true&background=0D1117&ring=67E8F9&fire=67E8F9&currStreakLabel=67E8F9" />
+
+<br/><br/>
+
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VarnikaMoorthy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9" />
+
+</div>
+
+## 07 / BEYOND THE CODE
+
+- Constantly exploring emerging technologies.
+- Interested in intelligent systems and practical AI applications.
+- Believer in continuous learning and building meaningful solutions.
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:164e63,50:172554,100:111827&height=2&section=footer" width="100%" />
+
+### LET'S BUILD SOMETHING MEANINGFUL.
+
+**Open to connecting, collaborating, and learning.**
+
+<a href="https://www.linkedin.com/in/varnika-moorthy-84411324a">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="mailto:varnikamoorthy7788@gmail.com">Email</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/VarnikaMoorthy">GitHub</a>
+
+<br/>
+
+<sub>Designed with curiosity. Built with purpose. ✦</sub>
+
+</div>
